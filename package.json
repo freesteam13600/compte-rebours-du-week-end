@@ -1,0 +1,10 @@
+{
+  "name": "compte-rebours-du-week-end",
+  "version": "1.0.0",
+  "description": "Compte les secondes, elles sont lourdes",
+  "main": "countdown.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node countdown.js"
+  }
+}
