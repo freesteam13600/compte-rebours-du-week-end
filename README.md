@@ -1,3 +1,4 @@
+![countdown CI](https://github.com/freesteam13600/compte-rebours-du-week-end/actions/workflows/ci.yml/badge.svg)
 # compte-rebours-du-week-end
 
 Il est 14h23 un mardi. Tu veux savoir combien de temps il reste.
