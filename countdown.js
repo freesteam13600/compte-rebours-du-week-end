@@ -13,7 +13,7 @@ function versLeWeekEnd(date = new Date()) {
   const j = Math.floor(restant / 1440);
   const h = Math.floor((restant % 1440) / 60);
   const m = restant % 60;
-  return `Encore ${j}j ${h}h ${m}min avant le week-end. Courage.`;
+  return `Encore ${j}j ${h}h ${m}min avant le week-end. Courage. (littéralement, on a compté pour toi)`;
 }
 
 module.exports = { versLeWeekEnd, minutesDepuisLundi };
