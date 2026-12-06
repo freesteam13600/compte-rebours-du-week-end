@@ -1,1 +1,2 @@
 - 2026-11-29 : `C'est le week-end 🎉`
+- 2026-12-06 : `C'est le week-end 🎉`
